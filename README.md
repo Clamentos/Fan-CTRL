@@ -4,8 +4,8 @@ A fully programmable PWM fan controller board for your desktop PC. It has 6 inpu
 
 The board can be powered from the USB-C port (this option does not provide power to the last 2 fan output channels) or the 5 power pads (solder wires from a SATA cable).
 
-![FANCTRL](./media/images/Fan-CTRL.png)
-![FANCTRL_PCB](./media/images/Fan-CTRL-PCB.png)
+![FANCTRL](./media/images/FanCTRL.png)
+![FANCTRL_PCB](./media/images/Fan-CTRL_PCB.png)
 
 *Board revision 1*
 
