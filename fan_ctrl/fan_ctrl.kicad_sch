@@ -6110,16 +6110,27 @@
 	)
 	(text "Fan-CTRL"
 		(exclude_from_sim no)
-		(at 246.38 31.75 0)
+		(at 246.38 25.4 0)
 		(effects
 			(font
 				(size 9 9)
 				(thickness 1)
 				(bold yes)
 			)
-			(justify left)
+			(justify left top)
 		)
 		(uuid "0dff99b3-1100-4bd5-96c8-09131da9a202")
+	)
+	(text "Microcontroller"
+		(exclude_from_sim no)
+		(at 93.98 109.22 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "133c0ee4-e0a8-426f-9029-1ca72e428d22")
 	)
 	(text "FAN-OUTs"
 		(exclude_from_sim no)
@@ -6143,6 +6154,30 @@
 		)
 		(uuid "2f3422a9-d182-46a0-a897-d4af73f5ec63")
 	)
+	(text "Programming"
+		(exclude_from_sim no)
+		(at 93.98 274.32 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "309f88d0-2059-4910-ab84-043fdb639c2b")
+	)
+	(text "Fully programmable PWM fan controller "
+		(exclude_from_sim no)
+		(at 246.38 40.64 0)
+		(effects
+			(font
+				(size 1.75 1.75)
+				(thickness 0.35)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "328f7aaf-260b-4d53-817a-89d4392bbac3")
+	)
 	(text "POWER"
 		(exclude_from_sim no)
 		(at 261.62 121.92 0)
@@ -6156,7 +6191,7 @@
 	)
 	(text "Power requirements:\n\n	- 12V: from primary: used to power 2 fans (2A max each limited by connector).\n             24V is also possible, which will give 24V to the extra headers.\n	- 5V: from USB or primary: used to power ICs and status LEDs.\n	- 3.3V: derived from 5V or primary: used to power ICs and status LEDs.\n	- Fan power out is taken from fan power in.\n	- Fan PWM-in and TACH-in must be 5V.\n\nGPIO-headers: directly from the MCU, all 3.3V and max 20mA per pin.\n\nFan inputs: 6 channels, 1:1 with outputs.\n\nFan outputs:\n\n	- 8 channels, first 6 are 1:1 with inputs + 2 from 12V primary\n	- 8 tachometer taps\n\nMCU boot modes:\n\n	- BOOT-MODE:\n		- 0: USB / UART download (flash the SPI ROM via USB / UART)\n		- 1: SPI boot (boot from SPI ROM)\n\n	- STRAP-3: ROM message printing (check technical reference manual)"
 		(exclude_from_sim no)
-		(at 246.38 40.64 0)
+		(at 246.38 46.99 0)
 		(effects
 			(font
 				(size 1 1)
@@ -6164,6 +6199,28 @@
 			(justify left top)
 		)
 		(uuid "4b952ab4-45e4-476d-aca1-a365482a9239")
+	)
+	(text "Power"
+		(exclude_from_sim no)
+		(at 240.03 274.32 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "5e90a5b6-277f-4e54-b89c-4f3a83cf05fe")
+	)
+	(text "Connectors"
+		(exclude_from_sim no)
+		(at 240.03 109.22 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6f384a68-45b7-411c-9fa6-1ac0e23e6fdc")
 	)
 	(text "MCU"
 		(exclude_from_sim no)
@@ -6186,6 +6243,17 @@
 		)
 		(uuid "99d47524-6206-4350-806f-822944305e2c")
 	)
+	(text "Status"
+		(exclude_from_sim no)
+		(at 93.98 223.52 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "9c617a9f-cd6f-4548-a390-435fc453b090")
+	)
 	(text "PWM"
 		(exclude_from_sim no)
 		(at 261.62 116.84 0)
@@ -6196,6 +6264,39 @@
 			(justify left)
 		)
 		(uuid "a430eb30-9390-4500-86b5-a724726cd6fc")
+	)
+	(text "USB-C"
+		(exclude_from_sim no)
+		(at 93.98 172.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a90e81f5-886d-46db-835b-bad88ad16b62")
+	)
+	(text "Voltage shifting"
+		(exclude_from_sim no)
+		(at 240.03 172.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "cc1fb8c2-f1cb-4021-a558-755d187a8f4b")
+	)
+	(text "PWM to analog"
+		(exclude_from_sim no)
+		(at 240.03 223.52 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "da1d69e2-d86b-457f-a3f5-520b82cd9648")
 	)
 	(text "CC-BY-SA"
 		(exclude_from_sim no)
