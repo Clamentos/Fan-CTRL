@@ -1,0 +1,10 @@
+fp-info-cache
+fp-lib-table
+sym-lib-table
+fabrication-toolkit-options.json
+production/
+*-backups/
+place_footprints.*
+*.kicad_prl
+*.bak
+*.net
